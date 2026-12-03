@@ -12,8 +12,12 @@
 <?import javafx.scene.layout.ColumnConstraints?>
 <?import javafx.scene.layout.GridPane?>
 <?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.RowConstraints?>
 <?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Polygon?>
+<?import javafx.scene.shape.Rectangle?>
 
 <BorderPane prefHeight="650.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
     <!-- Lewy panel ze zwijanymi sekcjami (Samochód, Skrzynia, Silnik, Sprzęgło) -->
@@ -219,9 +223,26 @@
                 <AnchorPane fx:id="mapaAnchorPane" VBox.vgrow="ALWAYS">
                     <children>
                         <Label layoutX="14.0" layoutY="14.0" text="Mapa" />
-                        <VBox fx:id="carBox" alignment="CENTER" layoutX="35.0" layoutY="50.0" spacing="2.0" style="-fx-background-color: crimson; -fx-padding: 6 10; -fx-background-radius: 6;">
+                        <VBox fx:id="carBox" alignment="CENTER" layoutX="35.0" layoutY="50.0" spacing="2.0">
                             <children>
-                                <Label style="-fx-text-fill: white; -fx-font-weight: bold;" text="Car" />
+                                <Pane prefHeight="32.0" prefWidth="64.0">
+                                    <children>
+                                        <!-- Dach / kabina -->
+                                        <Polygon fill="#d90429" points="14.0, 14.0, 22.0, 3.0, 44.0, 3.0, 52.0, 14.0" stroke="BLACK" strokeWidth="1.0" />
+                                        <!-- Szyba -->
+                                        <Polygon fill="#caf0f8" points="18.0, 13.0, 24.0, 5.0, 42.0, 5.0, 48.0, 13.0" />
+                                        <!-- Nadwozie -->
+                                        <Rectangle arcHeight="6.0" arcWidth="6.0" fill="#ef233c" height="12.0" layoutX="4.0" layoutY="13.0" stroke="BLACK" strokeWidth="1.0" width="56.0" />
+                                        <!-- Reflektor -->
+                                        <Rectangle fill="#ffd166" height="4.0" layoutX="56.0" layoutY="16.0" width="4.0" />
+                                        <!-- Koła -->
+                                        <Circle fill="#2b2d42" layoutX="16.0" layoutY="26.0" radius="5.5" stroke="BLACK" strokeWidth="1.0" />
+                                        <Circle fill="#edf2f4" layoutX="16.0" layoutY="26.0" radius="2.0" />
+                                        <Circle fill="#2b2d42" layoutX="48.0" layoutY="26.0" radius="5.5" stroke="BLACK" strokeWidth="1.0" />
+                                        <Circle fill="#edf2f4" layoutX="48.0" layoutY="26.0" radius="2.0" />
+                                    </children>
+                                </Pane>
+                                <Label style="-fx-font-weight: bold;" text="Car" />
                             </children>
                         </VBox>
                     </children>
