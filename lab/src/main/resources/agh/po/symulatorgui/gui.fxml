@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="650.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+    <!-- Lewy panel ze zwijanymi sekcjami (Samochód, Skrzynia, Silnik, Sprzęgło) -->
+    <left>
+        <ScrollPane fitToWidth="true" prefWidth="280.0" BorderPane.alignment="CENTER">
+            <content>
+                <VBox spacing="8.0">
+                    <padding>
+                        <Insets bottom="8.0" left="8.0" right="8.0" top="8.0" />
+                    </padding>
+                    <children>
+                        <!-- Sekcja 1: Samochód -->
+                        <TitledPane animated="false" text="Samochód">
+                            <content>
+                                <VBox spacing="8.0">
+                                    <children>
+                                        <GridPane hgap="8.0" vgap="6.0">
+                                            <columnConstraints>
+                                                <ColumnConstraints minWidth="95.0" />
+                                                <ColumnConstraints hgrow="ALWAYS" />
+                                            </columnConstraints>
+                                            <rowConstraints>
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                            </rowConstraints>
+                                            <children>
+                                                <Label text="Model:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                                                <TextField fx:id="modelTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                                                <Label text="Nr rejestracyjny:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                                                <TextField fx:id="nrRejestTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                                <Label text="Waga:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                                                <TextField fx:id="wagaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                                                <Label text="Prędkość:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                                                <TextField fx:id="predkoscTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                                                <Label text="Status:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                                                <TextField fx:id="statusTextField" editable="false" text="Wyłączony" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                                            </children>
+                                        </GridPane>
+                                        <HBox spacing="8.0">
+                                            <children>
+                                                <Button fx:id="wlaczButton" maxWidth="Infinity" text="Włącz" HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="wylaczButton" maxWidth="Infinity" text="Wyłącz" HBox.hgrow="ALWAYS" />
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+
+                        <!-- Sekcja 2: Skrzynia biegów -->
+                        <TitledPane animated="false" text="Skrzynia Biegów">
+                            <content>
+                                <VBox spacing="8.0">
+                                    <children>
+                                        <GridPane hgap="8.0" vgap="6.0">
+                                            <columnConstraints>
+                                                <ColumnConstraints minWidth="95.0" />
+                                                <ColumnConstraints hgrow="ALWAYS" />
+                                            </columnConstraints>
+                                            <rowConstraints>
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                            </rowConstraints>
+                                            <children>
+                                                <Label text="Nazwa:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                                                <TextField fx:id="skrzyniaNazwaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                                                <Label text="Cena:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                                                <TextField fx:id="skrzyniaCenaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                                <Label text="Waga:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                                                <TextField fx:id="skrzyniaWagaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                                                <Label text="Bieg:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                                                <TextField fx:id="biegTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                                            </children>
+                                        </GridPane>
+                                        <HBox spacing="8.0">
+                                            <children>
+                                                <Button fx:id="zwiekszBiegButton" maxWidth="Infinity" text="Zwiększ bieg" HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="zmniejszBiegButton" maxWidth="Infinity" text="Zmniejsz bieg" HBox.hgrow="ALWAYS" />
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+
+                        <!-- Sekcja 3: Silnik -->
+                        <TitledPane animated="false" text="Silnik">
+                            <content>
+                                <VBox spacing="8.0">
+                                    <children>
+                                        <GridPane hgap="8.0" vgap="6.0">
+                                            <columnConstraints>
+                                                <ColumnConstraints minWidth="95.0" />
+                                                <ColumnConstraints hgrow="ALWAYS" />
+                                            </columnConstraints>
+                                            <rowConstraints>
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                            </rowConstraints>
+                                            <children>
+                                                <Label text="Nazwa:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                                                <TextField fx:id="silnikNazwaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                                                <Label text="Cena:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                                                <TextField fx:id="silnikCenaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                                <Label text="Waga:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                                                <TextField fx:id="silnikWagaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                                                <Label text="Obroty:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                                                <TextField fx:id="obrotyTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                                            </children>
+                                        </GridPane>
+                                        <HBox spacing="8.0">
+                                            <children>
+                                                <Button fx:id="dodajGazuButton" maxWidth="Infinity" text="Dodaj gazu" HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="ujmijGazuButton" maxWidth="Infinity" text="Ujmij gazu" HBox.hgrow="ALWAYS" />
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+
+                        <!-- Sekcja 4: Sprzęgło -->
+                        <TitledPane animated="false" text="Sprzęgło">
+                            <content>
+                                <VBox spacing="8.0">
+                                    <children>
+                                        <GridPane hgap="8.0" vgap="6.0">
+                                            <columnConstraints>
+                                                <ColumnConstraints minWidth="95.0" />
+                                                <ColumnConstraints hgrow="ALWAYS" />
+                                            </columnConstraints>
+                                            <rowConstraints>
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                                <RowConstraints />
+                                            </rowConstraints>
+                                            <children>
+                                                <Label text="Nazwa:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                                                <TextField fx:id="sprzegloNazwaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                                                <Label text="Cena:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                                                <TextField fx:id="sprzegloCenaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                                <Label text="Waga:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                                                <TextField fx:id="sprzegloWagaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                                                <Label text="Stan:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                                                <TextField fx:id="stanSprzeglaTextField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                                            </children>
+                                        </GridPane>
+                                        <HBox spacing="8.0">
+                                            <children>
+                                                <Button fx:id="wcisnijSprzegloButton" maxWidth="Infinity" text="Naciśnij" HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="zwolnijSprzegloButton" maxWidth="Infinity" text="Zwolnij" HBox.hgrow="ALWAYS" />
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+                    </children>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </left>
+
+    <!-- Prawa/środkowa część: pasek wyboru samochodu u góry + zielona mapa -->
+    <center>
+        <VBox style="-fx-background-color: lightgreen;" BorderPane.alignment="CENTER">
+            <children>
+                <!-- Górny pasek wyboru pojazdu -->
+                <HBox alignment="CENTER" spacing="10.0" style="-fx-background-color: #d8f3dc;">
+                    <padding>
+                        <Insets bottom="8.0" left="12.0" right="12.0" top="8.0" />
+                    </padding>
+                    <children>
+                        <Label text="Samochód:" />
+                        <ComboBox fx:id="samochodComboBox" prefWidth="200.0" />
+                        <Button fx:id="dodajNowyButton" text="Dodaj nowy" />
+                        <Button fx:id="usunButton" text="Usuń" />
+                    </children>
+                </HBox>
+
+                <!-- Obszar mapy rozciągający się na całe wolne miejsce -->
+                <AnchorPane fx:id="mapaAnchorPane" VBox.vgrow="ALWAYS">
+                    <children>
+                        <Label layoutX="14.0" layoutY="14.0" text="Mapa" />
+                        <VBox fx:id="carBox" alignment="CENTER" layoutX="35.0" layoutY="50.0" spacing="2.0" style="-fx-background-color: crimson; -fx-padding: 6 10; -fx-background-radius: 6;">
+                            <children>
+                                <Label style="-fx-text-fill: white; -fx-font-weight: bold;" text="Car" />
+                            </children>
+                        </VBox>
+                    </children>
+                </AnchorPane>
+            </children>
+        </VBox>
+    </center>
+</BorderPane>
